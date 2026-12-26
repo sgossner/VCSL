@@ -7,6 +7,8 @@ This collection is under a Creative Commons 0 license. Essentially it's Public D
 
 The easiest way to keep up to date is to set up a local copy of the repository with Github Desktop, then just 'Fetch origin' whenever something new comes out. Install Github Desktop, then back on the VCSL main branch page click 'Clone or Download' then 'Open in Desktop'.
 
+Note: VCSL 1 is pending archival since its final release in 2019. No additional samples or features are planned at this time; a future VCSL 2 will replace VCSL 1 entirely.
+
 # SFZ Version
 You can download the SFZ version from the latest release here:
 
