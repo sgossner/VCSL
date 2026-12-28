@@ -16,6 +16,7 @@ volume=11.205517
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_G1_mp1.wav
 pitch_keycenter=31
 lokey=30
@@ -25,6 +26,7 @@ volume=33.799319
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_G1_f1.wav
 pitch_keycenter=31
@@ -37,6 +39,7 @@ volume=13.816520
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_B1_mf1.wav
 pitch_keycenter=35
 lokey=34
@@ -47,6 +50,7 @@ volume=21.199185
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_B1_f1.wav
 pitch_keycenter=35
@@ -59,6 +63,7 @@ volume=8.877014
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_D2_mf1.wav
 pitch_keycenter=38
 lokey=37
@@ -69,6 +74,7 @@ volume=18.750459
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_D2_f1.wav
 pitch_keycenter=38
@@ -81,6 +87,7 @@ volume=3.889638
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_F2_mf1.wav
 pitch_keycenter=41
 lokey=40
@@ -91,6 +98,7 @@ volume=24.846014
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_F2_f1.wav
 pitch_keycenter=41
@@ -103,6 +111,7 @@ volume=12.582499
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_A2_mf1.wav
 pitch_keycenter=45
 lokey=44
@@ -112,6 +121,7 @@ volume=16.505365
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_A2_f1.wav
 pitch_keycenter=45
@@ -124,6 +134,7 @@ volume=6.113995
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_C3_mf3.wav
 pitch_keycenter=48
 lokey=47
@@ -133,6 +144,7 @@ volume=19.639021
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_C3_f2.wav
 pitch_keycenter=48
@@ -144,6 +156,7 @@ volume=6.523776
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_E3_mf1.wav
 pitch_keycenter=52
 lokey=51
@@ -154,6 +167,7 @@ volume=19.761176
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_E3_f1.wav
 pitch_keycenter=52
@@ -166,6 +180,7 @@ volume=13.379737
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_G3_mf1.wav
 pitch_keycenter=55
 lokey=54
@@ -176,6 +191,7 @@ volume=14.065751
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_G3_f1.wav
 pitch_keycenter=55
@@ -188,6 +204,7 @@ volume=8.294032
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_B3_mf1.wav
 pitch_keycenter=59
 lokey=58
@@ -198,6 +215,7 @@ volume=13.853713
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_B3_f1.wav
 pitch_keycenter=59
@@ -211,6 +229,7 @@ volume=10.783168
 //xfout_lovel=70
 //xfout_hivel=100
 hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_D4_mf1.wav
 pitch_keycenter=62
 lokey=61
@@ -221,6 +240,7 @@ volume=15.002996
 
 <region>
 //xfin_lovel=70
+lovel=70
 //xfin_hivel=100
 lovel=101
 sample=Concert Harp/KSHarp_D4_f1.wav
@@ -234,6 +254,7 @@ volume=9.539855
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_F4_mf1.wav
 pitch_keycenter=65
 lokey=64
@@ -244,6 +265,7 @@ volume=14.545013
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_F4_f1.wav
 pitch_keycenter=65
@@ -255,6 +277,7 @@ volume=10.425879
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_A4_mf1.wav
 pitch_keycenter=69
 lokey=68
@@ -265,6 +288,7 @@ volume=15.932846
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_A4_f1.wav
 pitch_keycenter=69
@@ -277,6 +301,7 @@ volume=11.111107
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_C5_mf1.wav
 pitch_keycenter=72
 lokey=71
@@ -287,6 +312,7 @@ volume=13.282487
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_C5_f1.wav
 pitch_keycenter=72
@@ -299,6 +325,7 @@ volume=8.665383
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_E5_mf1.wav
 pitch_keycenter=76
 lokey=75
@@ -309,6 +336,7 @@ volume=9.562105
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_E5_f1.wav
 pitch_keycenter=76
@@ -321,6 +349,7 @@ volume=6.291639
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_G5_mf1.wav
 pitch_keycenter=79
 lokey=78
@@ -331,6 +360,7 @@ volume=13.809883
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_G5_f1.wav
 pitch_keycenter=79
@@ -343,6 +373,7 @@ volume=12.597898
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_B5_mf1.wav
 pitch_keycenter=83
 lokey=82
@@ -353,6 +384,7 @@ volume=10.839091
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_B5_f1.wav
 pitch_keycenter=83
@@ -365,6 +397,7 @@ volume=15.437033
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_D6_mf1.wav
 pitch_keycenter=86
 lokey=85
@@ -375,6 +408,7 @@ volume=14.784993
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_D6_f1.wav
 pitch_keycenter=86
@@ -387,6 +421,7 @@ volume=9.053670
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_F6_mf1.wav
 pitch_keycenter=89
 lokey=88
@@ -397,6 +432,7 @@ volume=16.406056
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_F6_f1.wav
 pitch_keycenter=89
@@ -408,6 +444,7 @@ volume=7.864209
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_A6_mf1.wav
 pitch_keycenter=93
 lokey=92
@@ -418,6 +455,7 @@ volume=16.756118
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_A6_f1.wav
 pitch_keycenter=93
@@ -430,6 +468,7 @@ volume=11.901874
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_B6_mf1.wav
 pitch_keycenter=95
 lokey=95
@@ -439,6 +478,7 @@ volume=17.981156
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_B6_f1.wav
 pitch_keycenter=95
@@ -451,6 +491,7 @@ volume=7.044163
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_D7_p1.wav
 pitch_keycenter=98
 lokey=97
@@ -461,6 +502,7 @@ volume=33.261830
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_D7_f1.wav
 pitch_keycenter=98
@@ -473,6 +515,7 @@ volume=7.624314
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Concert Harp/KSHarp_F7_p1.wav
 pitch_keycenter=101
 lokey=100
@@ -483,6 +526,7 @@ volume=29.414672
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Concert Harp/KSHarp_F7_f1.wav
 pitch_keycenter=101
