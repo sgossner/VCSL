@@ -7,6 +7,7 @@ ampeg_release=15.000000
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_F1_soft_01.wav
 pitch_keycenter=41
 lokey=41
@@ -27,6 +28,7 @@ volume=23.636466
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_F1_loud_01.wav
 pitch_keycenter=41
@@ -37,6 +39,7 @@ volume=19.570500
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_C2_soft_01.wav
 pitch_keycenter=48
 lokey=45
@@ -58,6 +61,7 @@ volume=25.935313
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_C2_loud_01.wav
 pitch_keycenter=48
@@ -69,6 +73,7 @@ volume=14.443122
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_G2_soft_01.wav
 pitch_keycenter=55
 lokey=52
@@ -90,6 +95,7 @@ volume=27.614759
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_G2_loud_01.wav
 pitch_keycenter=55
@@ -101,6 +107,7 @@ volume=17.435073
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_B2_soft_01.wav
 pitch_keycenter=59
 lokey=58
@@ -122,6 +129,7 @@ volume=27.827660
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_B2_loud_01.wav
 pitch_keycenter=59
@@ -133,6 +141,7 @@ volume=19.247664
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_F3_soft_01.wav
 pitch_keycenter=65
 lokey=63
@@ -154,6 +163,7 @@ volume=25.917888
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_F3_loud_01.wav
 pitch_keycenter=65
@@ -165,6 +175,7 @@ volume=14.853747
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_C4_soft_01.wav
 pitch_keycenter=72
 lokey=69
@@ -186,6 +197,7 @@ volume=24.361622
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_C4_loud_01.wav
 pitch_keycenter=72
@@ -197,6 +209,7 @@ volume=14.991565
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_G4_soft_01.wav
 pitch_keycenter=79
 lokey=76
@@ -218,6 +231,7 @@ volume=28.135008
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_G4_loud_01.wav
 pitch_keycenter=79
@@ -229,6 +243,7 @@ volume=18.093528
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_B4_soft_01.wav
 pitch_keycenter=83
 lokey=82
@@ -250,6 +265,7 @@ volume=23.379722
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_B4_loud_01.wav
 pitch_keycenter=83
@@ -261,6 +277,7 @@ volume=10.981782
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_F5_soft_01.wav
 pitch_keycenter=89
 lokey=87
@@ -280,6 +297,7 @@ volume=37.067757
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_F5_loud_01.wav
 pitch_keycenter=89
@@ -290,6 +308,7 @@ volume=20.664081
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Marimba/Marimba_hit_Outrigger_C6_soft_01.wav
 pitch_keycenter=96
 lokey=93
@@ -309,6 +328,7 @@ volume=39.395381
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Marimba/Marimba_hit_Outrigger_C6_loud_01.wav
 pitch_keycenter=96

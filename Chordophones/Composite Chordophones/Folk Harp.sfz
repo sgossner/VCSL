@@ -7,6 +7,7 @@ ampeg_release=30.000000
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_C1_v2_RR1.wav
 pitch_keycenter=36
 lokey=36
@@ -16,6 +17,7 @@ volume=24.926296
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_C1_v3_RR1.wav
 pitch_keycenter=36
@@ -27,6 +29,7 @@ volume=9.887644
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_D1_v2_RR1.wav
 pitch_keycenter=38
 lokey=38
@@ -36,6 +39,7 @@ volume=15.839160
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_D1_v3_RR1.wav
 pitch_keycenter=38
@@ -47,6 +51,7 @@ volume=7.247854
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_E1_v2_RR1.wav
 pitch_keycenter=40
 lokey=40
@@ -56,6 +61,7 @@ volume=12.926927
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_E1_v3_RR1.wav
 pitch_keycenter=40
@@ -67,6 +73,7 @@ volume=1.700473
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_F#1_v2_RR1.wav
 pitch_keycenter=42
 lokey=42
@@ -76,6 +83,7 @@ volume=16.339891
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_F#1_v3_RR1.wav
 pitch_keycenter=42
@@ -87,6 +95,7 @@ volume=10.181566
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_G#1_v2_RR1.wav
 pitch_keycenter=44
 lokey=44
@@ -96,6 +105,7 @@ volume=24.189832
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_G#1_v3_RR1.wav
 pitch_keycenter=44
@@ -107,6 +117,7 @@ volume=7.315274
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_A#1_v2_RR1.wav
 pitch_keycenter=46
 lokey=46
@@ -115,6 +126,7 @@ volume=24.521607
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_A#1_v3_RR1.wav
 pitch_keycenter=46
@@ -126,6 +138,7 @@ volume=7.945127
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_C2_v2_RR1.wav
 pitch_keycenter=48
 lokey=48
@@ -134,6 +147,7 @@ volume=17.221299
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_C2_v3_RR1.wav
 pitch_keycenter=48
@@ -145,6 +159,7 @@ volume=-2.857059
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_D2_v2_RR1.wav
 pitch_keycenter=50
 lokey=50
@@ -153,6 +168,7 @@ volume=23.936936
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_D2_v3_RR1.wav
 pitch_keycenter=50
@@ -164,6 +180,7 @@ volume=9.958482
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_E2_v2_RR1.wav
 pitch_keycenter=52
 lokey=52
@@ -172,6 +189,7 @@ volume=22.477942
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_E2_v3_RR1.wav
 pitch_keycenter=52
@@ -183,6 +201,7 @@ volume=7.671092
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_F#2_v2_RR1.wav
 pitch_keycenter=54
 lokey=54
@@ -191,6 +210,7 @@ volume=17.777567
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_F#2_v3_RR1.wav
 pitch_keycenter=54
@@ -202,6 +222,7 @@ volume=4.941965
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_G#2_v2_RR1.wav
 pitch_keycenter=56
 lokey=56
@@ -211,6 +232,7 @@ volume=16.518966
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_G#2_v3_RR1.wav
 pitch_keycenter=56
@@ -222,6 +244,7 @@ volume=6.480280
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_A#2_v2_RR1.wav
 pitch_keycenter=58
 lokey=58
@@ -230,6 +253,7 @@ volume=16.099628
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_A#2_v3_RR1.wav
 pitch_keycenter=58
@@ -241,6 +265,7 @@ volume=7.499622
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_C3_v2_RR1.wav
 pitch_keycenter=60
 lokey=60
@@ -250,6 +275,7 @@ volume=23.294183
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_C3_v3_RR1.wav
 pitch_keycenter=60
@@ -261,6 +287,7 @@ volume=1.622423
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_D3_v2_RR1.wav
 pitch_keycenter=62
 lokey=62
@@ -270,6 +297,7 @@ volume=24.529100
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_D3_v3_RR1.wav
 pitch_keycenter=62
@@ -281,6 +309,7 @@ volume=6.175502
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_E3_v2_RR1.wav
 pitch_keycenter=64
 lokey=64
@@ -290,6 +319,7 @@ volume=15.812168
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_E3_v3_RR1.wav
 pitch_keycenter=64
@@ -301,6 +331,7 @@ volume=1.401295
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_F#3_v2_RR1.wav
 pitch_keycenter=66
 lokey=66
@@ -310,6 +341,7 @@ volume=24.960702
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_F#3_v3_RR1.wav
 pitch_keycenter=66
@@ -320,6 +352,7 @@ volume=4.510810
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_G#3_v2_RR1.wav
 pitch_keycenter=68
 lokey=68
@@ -329,6 +362,7 @@ volume=29.805447
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_G#3_v3_RR1.wav
 pitch_keycenter=68
@@ -340,6 +374,7 @@ volume=6.623642
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_A#3_v2_RR1.wav
 pitch_keycenter=70
 lokey=70
@@ -349,6 +384,7 @@ volume=11.823563
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_A#3_v3_RR1.wav
 pitch_keycenter=70
@@ -360,6 +396,7 @@ volume=3.850601
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_C4_v2_RR1.wav
 pitch_keycenter=72
 lokey=72
@@ -368,6 +405,7 @@ volume=25.162176
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_C4_v3_RR1.wav
 pitch_keycenter=72
@@ -379,6 +417,7 @@ volume=9.478148
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_D4_v2_RR1.wav
 pitch_keycenter=74
 lokey=74
@@ -388,6 +427,7 @@ volume=28.229904
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_D4_v3_RR1.wav
 pitch_keycenter=74
@@ -399,6 +439,7 @@ volume=2.742931
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_E4_v2_RR1.wav
 pitch_keycenter=76
 lokey=76
@@ -408,6 +449,7 @@ volume=14.077761
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_E4_v3_RR1.wav
 pitch_keycenter=76
@@ -419,6 +461,7 @@ volume=4.399534
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_F#4_v2_RR1.wav
 pitch_keycenter=78
 lokey=78
@@ -428,6 +471,7 @@ volume=22.668239
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_F#4_v3_RR1.wav
 pitch_keycenter=78
@@ -439,6 +483,7 @@ volume=7.632466
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_G#4_v2_RR1.wav
 pitch_keycenter=80
 lokey=80
@@ -448,6 +493,7 @@ volume=16.321129
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_G#4_v3_RR1.wav
 pitch_keycenter=80
@@ -459,6 +505,7 @@ volume=11.061676
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_A#4_v2_RR1.wav
 pitch_keycenter=82
 lokey=82
@@ -468,6 +515,7 @@ volume=15.124669
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_A#4_v3_RR1.wav
 pitch_keycenter=82
@@ -479,6 +527,7 @@ volume=1.116480
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_C5_v2_RR1.wav
 pitch_keycenter=84
 lokey=84
@@ -488,6 +537,7 @@ volume=17.482124
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_C5_v3_RR1.wav
 pitch_keycenter=84
@@ -499,6 +549,7 @@ volume=9.812976
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_D5_v2_RR1.wav
 pitch_keycenter=86
 lokey=86
@@ -508,6 +559,7 @@ volume=23.557080
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_D5_v3_RR1.wav
 pitch_keycenter=86
@@ -519,6 +571,7 @@ volume=6.459412
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_E5_v2_RR1.wav
 pitch_keycenter=88
 lokey=88
@@ -527,6 +580,7 @@ volume=14.803390
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_E5_v3_RR1.wav
 pitch_keycenter=88
@@ -537,6 +591,7 @@ volume=11.897952
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_F#5_v2_RR1.wav
 pitch_keycenter=90
 lokey=90
@@ -545,6 +600,7 @@ volume=13.395851
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_F#5_v3_RR1.wav
 pitch_keycenter=90
@@ -556,6 +612,7 @@ volume=5.588415
 <region>
 xfout_lovel=70
 xfout_hivel=100
+hivel=100
 sample=Folk Harp/EWHarp_Normal_G#5_v2_RR1.wav
 pitch_keycenter=92
 lokey=92
@@ -564,6 +621,7 @@ volume=14.939987
 
 <region>
 xfin_lovel=70
+lovel=70
 xfin_hivel=100
 sample=Folk Harp/EWHarp_Normal_G#5_v3_RR1.wav
 pitch_keycenter=92

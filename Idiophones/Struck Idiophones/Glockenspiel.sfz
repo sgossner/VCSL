@@ -7,6 +7,7 @@ ampeg_release=15.000000
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Glockenspiel/glock_soft_G4_01.wav
 pitch_keycenter=67
 lokey=67
@@ -26,6 +27,7 @@ volume=19.036282
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Glockenspiel/glock_loud_G4_01.wav
 pitch_keycenter=67
@@ -36,6 +38,7 @@ volume=18.191549
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Glockenspiel/glock_soft_C5_02.wav
 pitch_keycenter=72
 lokey=70
@@ -56,6 +59,7 @@ volume=18.174778
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Glockenspiel/glock_loud_C5_01.wav
 pitch_keycenter=72
@@ -66,6 +70,7 @@ volume=15.700447
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Glockenspiel/glock_soft_G5_01.wav
 pitch_keycenter=79
 lokey=76
@@ -86,6 +91,7 @@ volume=19.879612
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Glockenspiel/glock_loud_G5_01.wav
 pitch_keycenter=79
@@ -96,6 +102,7 @@ volume=16.175601
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Glockenspiel/glock_soft_C6_01.wav
 pitch_keycenter=84
 lokey=82
@@ -116,6 +123,7 @@ volume=26.071762
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Glockenspiel/glock_loud_C6_01.wav
 pitch_keycenter=84
@@ -153,6 +161,7 @@ volume=15.643213
 <region>
 xfout_lovel=0
 xfout_hivel=83
+hivel=83
 sample=Glockenspiel/glock_soft_C7_03.wav
 pitch_keycenter=96
 lokey=95
@@ -173,6 +182,7 @@ volume=26.288723
 
 <region>
 xfin_lovel=84
+lovel=84
 xfin_hivel=127
 sample=Glockenspiel/glock_loud_C7_01.wav
 pitch_keycenter=96
